@@ -1,16 +1,70 @@
-# React + Vite
+# Noch 'n Biss
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A website for a fictional fusion comfort-food restaurant, built with React, Vite and Tailwind CSS.
 
-Currently, two official plugins are available:
+**Live demo:** https://296apurva.github.io/Restaurant_Noch-nBiss/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+> This is a practice project. The restaurant is not real and reservations are not processed.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Home:** hero section introducing the restaurant
+- **Menu:** dish cards for Käsespätzle, Aloo Tikki and Germknödel
+- **About Us:** the restaurant's story and contact details
+- **Reservations:** form for name, date and time, with a confirmation alert (demo only)
+- Page switching with React state, without reloading
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React 19
+- Vite 7
+- Tailwind CSS 3
+- ESLint
+- GitHub Pages
+
+## Project Structure
+
+```
+src/
+├── assets/        # Dish images
+├── components/    # Navbar, MenuCard
+├── pages/         # Home, Menu, About, Reservations
+├── App.jsx        # Switches between pages
+├── main.jsx       # Entry point
+└── index.css      # Tailwind and fonts
+```
+
+## Getting Started
+
+You need Node.js 20.19+ or 22.12+.
+
+```bash
+git clone https://github.com/296apurva/Restaurant_Noch-nBiss.git
+cd Restaurant_Noch-nBiss
+npm install
+npm run dev
+```
+
+Open the address shown in the terminal.
+
+## Scripts
+
+| Command | Purpose |
+|---|---|
+| `npm run dev` | Start the development server |
+| `npm run build` | Build for production into `dist/` |
+| `npm run preview` | Preview the production build |
+| `npm run lint` | Check the code with ESLint |
+
+## Deployment
+
+The site is served from the `gh-pages` branch. Set `base` in `vite.config.js` to `/Restaurant_Noch-nBiss/`, then run:
+
+```bash
+npm run build
+npx gh-pages -d dist
+```
+
+## Author
+
+[Apurva Karan](https://github.com/296apurva)
